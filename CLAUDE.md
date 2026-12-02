@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Simunye Netball Community — a fully static React site (Phase 1 of 3) for a mixed corporate social netball team in Sandton, deployed to GitHub Pages. `brief.md` is the product spec (pages, user stories, acceptance criteria, and an explicit out-of-scope list); read it before adding features. `example.html` is the standalone visual design reference that the React app's styling is derived from.
+Simunye Netball Community — a fully static React site (Phase 1 of 3) for a mixed corporate social netball team in Sandton, deployed to GitHub Pages. The site is built and maintained by Zero2Nine Solutions (https://zero2nine.co.za/), the repo owner's company; keep the "Powered by Zero2Nine Solutions" credit in the footer (`src/components/layout/Footer.jsx`). `brief.md` is the product spec (pages, user stories, acceptance criteria, and an explicit out-of-scope list); read it before adding features. `example.html` is the standalone visual design reference that the React app's styling is derived from.
 
 Hard constraints from the brief:
 - No backend, auth, database, or CMS. Don't add placeholder login screens or buttons implying backend functionality — if a feature isn't real in Phase 1 it shouldn't appear in the UI. See brief §8 for what's out of scope (player portal, polls, dashboards, booking workflows, payments, etc.).
