@@ -98,15 +98,18 @@ export default function Footer() {
           <p className="text-xs" style={{ color: 'rgba(255,255,255,0.5)' }}>
             © {new Date().getFullYear()} Simunye Netball Community. Sandton, Gauteng.
           </p>
-          <a
-            href={`${import.meta.env.BASE_URL}Simunye_Sponsorship_OnePager.pdf`}
-            className="text-xs hover:text-white underline transition-colors"
-            style={{ color: 'rgba(255,255,255,0.6)' }}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Download Sponsorship One-Pager (PDF)
-          </a>
+          <p className="text-xs" style={{ color: 'rgba(255,255,255,0.5)' }}>
+            Powered by{' '}
+            <a
+              href="https://zero2nine.co.za/"
+              className="hover:text-white underline transition-colors"
+              style={{ color: 'rgba(255,255,255,0.6)' }}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Zero2Nine Solutions
+            </a>
+          </p>
         </div>
       </div>
     </footer>
